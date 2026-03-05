@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #faf7f2;
+    font-family: "Cookie", cursive;
+    color: #2b2b2b;
+    text-align: center;
+}
+
+.home {
+    font-size: larger;
+    text-align: left;
+    display: block;
+    margin-left: 25px;
+    position: fixed;
+    
+}
+h1 {
+    text-align: center;
+}
+
+.main-image {
+    height: 250px;
+    width: 350px;
+}
+
+
+.steps-container {
+    max-width: 700px;
+    text-align: center;
+    margin: 0 auto;
+    line-height: 25px;
+}
+
+ol, ul {
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:visited {
+    color: inherit;
+}
+
+.ingredients {
+    margin-top: 18px;
+}
